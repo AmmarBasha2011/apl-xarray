@@ -1,0 +1,20 @@
+{
+  "name": "xarray",
+  "package": "xarray",
+  "version": "1.0.0",
+  "title": "مكتبة xarray — مصفوفات متعددة الأبعاد للغة APL",
+  "description": "مصفوفات متعددة الأبعاد. كلمات عربية للغة APL تلف حزمة xarray.",
+  "entry": "xarray_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "xarray"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "xarray"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-xarray"
+}
